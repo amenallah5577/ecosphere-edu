@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EchoSphere Edu | Admin</title>
+  <style>
+    body { margin: 0; padding: 32px; background: #09111f; color: #edf4ff; font: 14px/1.5 Arial, sans-serif; }
+    h1 { margin: 0 0 20px; }
+    table { width: 100%; border-collapse: collapse; background: #101d31; }
+    th, td { padding: 12px; border-bottom: 1px solid #263a59; text-align: left; vertical-align: top; }
+    th { color: #9fb4d5; }
+    a { color: #73b7ff; }
+  </style>
+</head>
+<body>
+  <h1>EchoSphere Edu private-session history</h1>
+  <table>
+    <thead><tr><th>Created</th><th>Session</th><th>Prompt</th><th>Report</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="4">Loading...</td></tr></tbody>
+  </table>
+  <script>
+    const escapeHtml = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" })[char]);
+    fetch("/api/admin/history", { credentials: "same-origin" })
+      .then((response) => response.ok ? response.json() : Promise.reject(new Error("Request failed")))
+      .then((items) => {
+        document.getElementById("rows").innerHTML = items.length ? items.map((item) => `
+          <tr>
+            <td>${escapeHtml(new Date(item.date).toLocaleString())}</td>
+            <td>${escapeHtml(String(item.sessionId || "").slice(0, 8))}...</td>
+            <td>${escapeHtml(item.prompt)}</td>
+            <td>${escapeHtml(item.title)}</td>
+          </tr>`).join("") : '<tr><td colspan="4">No reports yet.</td></tr>';
+      })
+      .catch(() => { document.getElementById("rows").innerHTML = '<tr><td colspan="4">Could not load history.</td></tr>'; });
+  </script>
+</body>
+</html>

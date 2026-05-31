@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EchoSphere Edu helps university students transform web sources and course PDFs into structured academic research briefs.">
+  <title>EchoSphere Edu | Research with clearer evidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="landing-body">
+  <div class="site-grid" aria-hidden="true"></div>
+  <header class="landing-header">
+    <a class="brand" href="/" aria-label="EchoSphere Edu home">
+      <span class="brand-mark" aria-hidden="true">E</span>
+      <span>
+        <strong>EchoSphere Edu</strong>
+        <small>AI-assisted academic research</small>
+      </span>
+    </a>
+    <nav class="landing-nav" aria-label="Primary navigation">
+      <a href="#workflow">Workflow</a>
+      <a href="#capabilities">Capabilities</a>
+      <a class="button button-quiet" href="/workspace.html">Open workspace</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Built for university research</p>
+        <h1>Turn scattered sources into a clearer academic brief.</h1>
+        <p class="hero-text">EchoSphere Edu combines live web discovery, source-grounded AI analysis, and in-memory PDF reading in one focused workspace for students and researchers.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/workspace.html">Start a research session</a>
+          <a class="button button-quiet" href="#workflow">See how it works</a>
+        </div>
+        <div class="engine-note" aria-live="polite">
+          <span class="status-dot" id="engineDot"></span>
+          <span id="engineStatus">Checking research engine status...</span>
+        </div>
+      </div>
+
+      <div class="hero-panel" aria-label="EchoSphere Edu sample report preview">
+        <div class="preview-topbar">
+          <span class="preview-kicker">Source-grounded brief</span>
+          <span class="preview-chip">PDF-aware</span>
+        </div>
+        <h2>How does generative AI affect formative assessment?</h2>
+        <p>Evidence points to faster feedback cycles when AI support is paired with transparent criteria and instructor review.</p>
+        <div class="preview-findings">
+          <div><span>01</span><strong>Compare multiple sources</strong></div>
+          <div><span>02</span><strong>Surface qualified findings</strong></div>
+          <div><span>03</span><strong>Export a cited brief</strong></div>
+        </div>
+        <div class="preview-sources">
+          <span>Verified sources</span>
+          <div class="source-line"></div>
+          <div class="source-line short"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Product capabilities">
+      <span>Live web discovery</span>
+      <span>Academic source cards</span>
+      <span>In-memory PDF analysis</span>
+      <span>Private reviewer sessions</span>
+    </section>
+
+    <section class="section-shell content-section" id="workflow">
+      <p class="eyebrow">A focused workflow</p>
+      <h2 class="section-title">Research support without the noise.</h2>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span>01</span>
+          <h3>Ask a research question</h3>
+          <p>Start with a topic, comparison, or course concept that needs structured exploration.</p>
+        </article>
+        <article class="step-card">
+          <span>02</span>
+          <h3>Add a course PDF when useful</h3>
+          <p>Attach a document for temporary in-memory analysis. Files are not saved to disk.</p>
+        </article>
+        <article class="step-card">
+          <span>03</span>
+          <h3>Review evidence and export</h3>
+          <p>Read the brief, inspect verified web sources, and download a Markdown report with citations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell content-section" id="capabilities">
+      <div class="capability-intro">
+        <div>
+          <p class="eyebrow">Designed for evidence literacy</p>
+          <h2 class="section-title">A practical companion for academic exploration.</h2>
+        </div>
+        <p>EchoSphere Edu is a prototype for turning an open research question into a traceable starting point. It helps students inspect sources and continue their own reasoning; it does not replace academic judgment.</p>
+      </div>
+      <div class="capability-grid">
+        <article>
+          <h3>Literature exploration</h3>
+          <p>Scan current web material and compare the signals returned by several sources.</p>
+        </article>
+        <article>
+          <h3>Course-document analysis</h3>
+          <p>Use an attached PDF as temporary context for a more relevant research brief.</p>
+        </article>
+        <article>
+          <h3>Private research library</h3>
+          <p>Return to your own recent briefs without exposing another reviewer's prompts.</p>
+        </article>
+        <article>
+          <h3>Cited Markdown export</h3>
+          <p>Download a clean research note that keeps the source links visible and reviewable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell final-cta">
+      <p class="eyebrow">Try the prototype</p>
+      <h2>Begin with one question worth exploring.</h2>
+      <a class="button button-primary" href="/workspace.html">Open EchoSphere Edu</a>
+    </section>
+  </main>
+
+  <footer class="landing-footer">
+    <span>EchoSphere Edu</span>
+    <span>AI-assisted academic research prototype</span>
+  </footer>
+  <script src="landing.js"></script>
+</body>
+</html>

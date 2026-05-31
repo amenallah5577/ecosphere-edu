@@ -1,0 +1,36 @@
+{
+  "name": "ecosphere-edu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EchoSphere Edu is an AI-assisted academic research workspace for source-grounded web and PDF analysis.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/landing.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "academic-research",
+    "ai",
+    "education",
+    "express",
+    "groq",
+    "mongodb",
+    "pdf",
+    "tavily"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-basic-auth": "^1.2.1",
+    "express-rate-limit": "^8.5.2",
+    "groq-sdk": "^0.3.3",
+    "mongoose": "^8.3.0",
+    "multer": "^2.1.1",
+    "pdf-parse": "^2.4.5"
+  }
+}

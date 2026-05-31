@@ -1,0 +1,28 @@
+[build]
+  publish = "public"
+
+[[redirects]]
+  from = "/api/health"
+  to = "https://ecosphere-edu-api.onrender.com/api/health"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/history"
+  to = "https://ecosphere-edu-api.onrender.com/api/history"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/dispatch"
+  to = "https://ecosphere-edu-api.onrender.com/api/dispatch"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
